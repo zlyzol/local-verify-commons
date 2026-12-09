@@ -1,0 +1,4 @@
+/local-verify
+*.exe
+*.swp
+.DS_Store
